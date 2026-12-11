@@ -496,7 +496,7 @@
       "name": "models/gemini-omni-1.1-flash",
       "version": "001",
       "displayName": "Gemini Omni 1.1 Flash",
-      "description": "Gemini Omni 1.1 Flash ",
+      "description": "Gemini Omni 1.1 Flash",
       "inputTokenLimit": 131072,
       "outputTokenLimit": 65536,
       "supportedGenerationMethods": [
